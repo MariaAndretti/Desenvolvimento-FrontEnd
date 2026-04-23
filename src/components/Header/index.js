@@ -1,15 +1,18 @@
-function Header () {
- return (
+import styles from "./Header.module.css" ;
 
-    <header>
-        <span>Senai</span>
-        <nav>
-            <a href="#">Contato</a>
-            <a href="#">Sobre</a>
-        </nav>
+
+function Header() {
+  return (
+    <header className={styles.header}>
+      <span>Senai</span>
+      <nav>
+        <a href="#">Contato</a>
+        <a href="#">Sobre</a>
+      </nav>
+
     </header>
- )
 
-};
 
+  )
+}
 export default Header;
