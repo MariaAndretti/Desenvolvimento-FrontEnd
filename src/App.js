@@ -1,13 +1,15 @@
-import Header from "./components/Header";
+import Header from "./components/Header"
+import Footer from "./components/footer";
 
 function App() {
   return (
-    <>
-    <Header />
-    <h1>Olá Mundo</h1>
-      <h2>Desenvolvimento de Sistema</h2>
-    </>
-  );
+   <>
+   <Header />
+   <h1>OIIIIIIIII</h1>
+   <Footer
+   </>
+
+  )
 }
 
 export default App;
